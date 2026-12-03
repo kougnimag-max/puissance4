@@ -66,3 +66,13 @@ def test_match_nul_quand_le_plateau_est_plein():
     p = Partie(humain("Aya", "X"), humain("Bob", "O"), plateau=plein)
     assert p.est_terminee
     assert p.gagnant is None
+
+def test_annuler_dernier_tour_revient_au_meme_joueur(partie):
+        jouer_plusieurs(partie, [0, 1])  # Aya puis Bob
+        assert partie.annuler_dernier_tour() is True
+        assert partie.joueur_courant.nom == "Aya"
+        assert partie.plateau.case(5, 0) is None
+        assert partie.plateau.case(5, 1) is None
+
+def test_annuler_dernier_tour_sans_coup(partie):
+        assert partie.annuler_dernier_tour() is False

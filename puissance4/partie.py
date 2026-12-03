@@ -56,3 +56,13 @@ class Partie:
             return False
         self._gagnant = None
         return True
+
+    def annuler_dernier_tour(self) -> bool:
+        """Annule les coups jusqu'à ce que ce soit de nouveau au joueur courant de jouer."""
+        demandeur = self.joueur_courant
+        annule = False
+        while self.annuler():
+            annule = True
+            if self.joueur_courant is demandeur:
+                break
+        return annule
