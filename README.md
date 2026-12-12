@@ -1,7 +1,7 @@
 # Puissance 4 – POO & Design Patterns
 
-**Binôme :** NOM Prénom · NOM Prénom
-**Module :** B2 · Conception POO & Design Patterns
+Binôme :KOUGNIMA Godwin / GUETAPE Pierrette
+Module :B2 · Conception POO & Design Patterns
 
 Un Puissance 4 en ligne de commande, jouable à deux humains, contre une IA ou entre deux IA, avec annulation des coups et deux thèmes d'affichage.
 Le jeu est un prétexte : l'objectif est la **qualité de la conception**. Le détail des choix est dans [RAPPORT.md](RAPPORT.md).
